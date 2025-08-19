@@ -37,7 +37,7 @@ export function NotificationProvider({ children }: { children: ReactNode }) {
   return (
     <NotificationContext.Provider value={{ notifyTx }}>
       {children}
-      <Toaster position="top-right" />
+      <Toaster position="bottom-right" />
     </NotificationContext.Provider>
   );
 }
